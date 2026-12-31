@@ -92,6 +92,18 @@
             }
           },
           {
+            "id": "931e2960d20aad61",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-31 17.27.17.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-31 17.27.17.excalidraw"
+            }
+          },
+          {
             "id": "cb8c5491a5883c8b",
             "type": "leaf",
             "state": {
@@ -121,7 +133,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -289,12 +301,14 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "18dac1d3bdf19acf",
+  "active": "931e2960d20aad61",
   "lastOpenFiles": [
+    "Excalidraw/Drawing 2026-12-31 17.27.17.excalidraw.svg",
+    "GPS Module.md",
+    "Excalidraw/Drawing 2026-12-31 17.27.17.excalidraw.md",
     "Pasted image 20261231170839.png",
     "Pasted image 20261231162254.png",
     "Accelerometer Module.md",
-    "GPS Module.md",
     "Compass Module.md",
     "Pasted image 20261231111746.png",
     "Excalidraw/Drawing 2026-12-29 12.17.38.excalidraw.md",
@@ -305,7 +319,6 @@
     "Pasted image 20261229122838.png",
     "Pasted image 20261229122625.png",
     "Pasted image 20261229122313.png",
-    "Pasted image 20261229121910.png",
     "Untitled 1.md",
     "Excalidraw/TODOs.md",
     "Excalidraw/Diagram V1.md",
