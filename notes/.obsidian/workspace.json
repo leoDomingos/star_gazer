@@ -46,6 +46,35 @@
             }
           },
           {
+            "id": "4c5d1f8d762fb8ea",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-29 12.17.38.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-29 12.17.38.excalidraw"
+            }
+          },
+          {
+            "id": "05d7bea6cc318820",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Accelerometer Module.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Accelerometer Module"
+            }
+          },
+          {
             "id": "cb8c5491a5883c8b",
             "type": "leaf",
             "state": {
@@ -53,7 +82,10 @@
               "state": {
                 "file": "Star Gazer - Project Brainstorm.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Star Gazer - Project Brainstorm"
@@ -72,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -134,7 +166,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "5f33606e4dc99eb1",
@@ -240,16 +272,26 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "10917f3a0b0da6d3",
+  "active": "05d7bea6cc318820",
   "lastOpenFiles": [
-    "Excalidraw/Drawing 2026-12-28 19.04.20.excalidraw.svg",
-    "Excalidraw/TODOs.svg",
+    "Compass Module.md",
+    "Accelerometer Module.md",
+    "Pasted image 20261231111746.png",
+    "Excalidraw/Drawing 2026-12-29 12.17.38.excalidraw.md",
+    "Pasted image 20261229123225.png",
+    "Pasted image 20261229123129.png",
+    "Pasted image 20261229122914.png",
+    "Pasted image 20261229122858.png",
+    "Pasted image 20261229122838.png",
+    "Pasted image 20261229122625.png",
+    "Pasted image 20261229122313.png",
+    "Pasted image 20261229121910.png",
+    "Excalidraw/Drawing 2026-12-29 12.17.38.excalidraw.svg",
+    "Untitled 1.md",
     "Excalidraw/TODOs.md",
-    "Excalidraw/Diagram V1.svg",
     "Excalidraw/Diagram V1.md",
     "Star Gazer - Project Brainstorm.md",
     "Excalidraw",
-    "Untitled.md",
     "desktop.ini",
     "Welcome.md"
   ]
